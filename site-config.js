@@ -6,7 +6,7 @@ window.SITE_CONFIG = {
   zaloPhone: "",
   // Điền username Telegram cá nhân (không có @, ví dụ: "hai_dev_vn") để khách nhắn trực tiếp.
   // Nếu để trống, nút Telegram sẽ trỏ tạm về bot demo @Remote_Radar_VN_bot.
-  telegramUsername: "",
+  telegramUsername: "Cao_Hai_Phong",
   demoChannelUrl: "https://t.me/remoteradar_vn",
   demoChannelLabel: "@remoteradar_vn",
   demoBotUrl: "https://t.me/Remote_Radar_VN_bot",
